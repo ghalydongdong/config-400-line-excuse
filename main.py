@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "I added 400 lines of config so 'hello world' could be localized, feature-flagged, A/B tested, and emergency-rolled-back if the greeting ever offended production."
+ENTRY = "The 400 lines are config so 'hello world' can be localized, feature-flagged, A/B-tested, and rolled back in one click if the greeting offends production."
 
 os.makedirs("/output", exist_ok=True)
 with open("/output/entry.txt", "w", encoding="utf-8") as f:
